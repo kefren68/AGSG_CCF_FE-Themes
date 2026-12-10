@@ -1,0 +1,10 @@
+# id|name|version|author|license|min_launcher|zip_bytes|unpacked_bytes|sha256|has_vertical|file
+AtariAge|AtariAge|1.0|kefren68|CC BY-NC-SA 4.0|1.7|25534300|26262499|80e796b24818c6076240cfbd0d6b31bdf29e66566d801a35f26e605a44a0bd01|1|https://github.com/kefren68/AGSG_CCF_FE-Themes/releases/download/themes/AtariAge-1.0.zip
+Ckau|Ckau|1.0|kefren68|CC BY-NC-SA 4.0|1.7|20765583|23185130|4f11155c292b2caa81f6e84cd84faf49a77f22d38475f73252d6532bdccc885b|1|https://github.com/kefren68/AGSG_CCF_FE-Themes/releases/download/themes/Ckau-1.0.zip
+Ckau_bw|Ckau_bw|1.0|kefren68|CC BY-NC-SA 4.0|1.7|20161075|22187586|44290de7a05a0eda3f002d73ca6ba7a70aa3d971f02264002b66355455ae0bb3|1|https://github.com/kefren68/AGSG_CCF_FE-Themes/releases/download/themes/Ckau_bw-1.0.zip
+Crispy|Crispy|1.0|kefren68|CC BY-NC-SA 4.0|1.7|21169736|21778607|338e6f1f3733eab3f1717176119eae80b74f82121c7cb5a79bb1c4a8e7fed4fe|1|https://github.com/kefren68/AGSG_CCF_FE-Themes/releases/download/themes/Crispy-1.0.zip
+FunMachines|FunMachines|1.0|kefren68|CC BY-NC-SA 4.0|1.7|44861564|46184477|8d39a8cf45e6928491b179cd0f8c7493839db1748c0289b3f1556fb1a1dd41cc|1|https://github.com/kefren68/AGSG_CCF_FE-Themes/releases/download/themes/FunMachines-1.0.zip
+GSG|GSG|1.0|kefren68|CC BY-NC-SA 4.0|1.7|45124156|48431741|2fd2c7ec551a69930515dbc66ec88c3560d6f4b599e2e887dbcb2700e50d56cd|1|https://github.com/kefren68/AGSG_CCF_FE-Themes/releases/download/themes/GSG-1.0.zip
+GSG_3D|GSG_3D|1.0|kefren68|CC BY-NC-SA 4.0|1.7|45507663|48787894|24b40b669ac28d04b573f21f68d0023fdd28175b477f6adfa201db7d95845a23|1|https://github.com/kefren68/AGSG_CCF_FE-Themes/releases/download/themes/GSG_3D-1.0.zip
+GSG_55th|GSG_55th|1.0|kefren68|CC BY-NC-SA 4.0|1.7|33252750|34569167|a12abba5ba6c02d2438adeff18bc52dcd3db5527a1af1a41ee687be926c41f4a|0|https://github.com/kefren68/AGSG_CCF_FE-Themes/releases/download/themes/GSG_55th-1.0.zip
+default|default|1.0|kefren68|CC BY-NC-SA 4.0|1.7|31946073|32675207|dc0b41b2cf8fef0152411c8bccae1f699e376212a86557faeb1625d364ef9186|1|https://github.com/kefren68/AGSG_CCF_FE-Themes/releases/download/themes/default-1.0.zip

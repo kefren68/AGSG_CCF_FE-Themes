@@ -1,0 +1,37 @@
+name: Validate themes
+
+on:
+  pull_request:
+    paths:
+      - 'themes/**'
+      - 'tools/**'
+  push:
+    branches: [main]
+    paths:
+      - 'themes/**'
+      - 'tools/**'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: No music in themes
+        run: |
+          found=$(find themes -mindepth 2 -maxdepth 2 -type d -iname music)
+          if [ -n "$found" ]; then
+            echo "Music folders are not accepted:"; echo "$found"; exit 1
+          fi
+
+      - name: Check every theme (types, names, sizes, meta.txt, CREDITS.txt)
+        run: |
+          if [ -n "$(find themes -mindepth 1 -maxdepth 1 -type d | head -1)" ]; then
+            python3 -I tools/theme_pack.py validate themes --require-meta
+          else
+            echo "No themes in themes/ yet."
+          fi

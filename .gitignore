@@ -1,0 +1,5 @@
+# The packages are published as release assets, not committed
+release/
+*.zip
+__pycache__/
+*.pyc

@@ -25,6 +25,8 @@ You need a WiFi connection. If you replace a theme that is already installed, yo
 
 ## Licenses
 
+**The scripts and the documentation of this repository** (`tools/`, `.github/`, README, CONTRIBUTING, MAINTAINING) are released under the [MIT License](LICENSE). The themes are not covered by it.
+
 Every theme has its own license, written in its `meta.txt` and `CREDITS.txt`. Most of the themes published here reuse images from other themes released under
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), so they are published under the same license: **share and adapt with credit, no commercial use**.
 

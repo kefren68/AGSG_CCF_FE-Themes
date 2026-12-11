@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 kefren68
 """
 theme_pack.py - validates AGSG CCF FE themes and builds the zip packages + index
 for the "download themes" feature.

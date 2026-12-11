@@ -150,7 +150,7 @@ def version_ok(v): return bool(re.match(r'^\d+(\.\d+){0,2}$', v or ''))
 
 def check_theme(themes_dir, name, require_meta=False):
     """Returns dict(name, files, unpacked, meta, has_v, errors, warnings)"""
-    r = dict(name=name, files=[], unpacked=0, meta={}, has_v=False, errors=[], warnings=[])
+    r = dict(name=name, files=[], dirs=[], unpacked=0, meta={}, has_v=False, errors=[], warnings=[])
     root = os.path.join(themes_dir, name)
     if not NAME_RE.match(name) or len(name) > MAX_NAME_LEN or name.lower().endswith('_v'):
         r['errors'].append('bad theme name (letters, digits, space, _ . - ; max %d chars; may not end with _V)' % MAX_NAME_LEN)
@@ -159,6 +159,8 @@ def check_theme(themes_dir, name, require_meta=False):
     if not os.path.isfile(os.path.join(root, 'theme.cfg')): r['errors'].append('theme.cfg missing at the theme root')
     files, errs, warns = scan_folder(root, name)
     r['errors'] += errs; r['warnings'] += warns
+    if EXCLUDE_MUSIC and os.path.isdir(os.path.join(root, 'music')) and not os.path.islink(os.path.join(root, 'music')):
+        r['dirs'].append(name + '/music/')       # an empty music/ folder travels with the theme (the launcher keeps the user's music in it)
     vroot = os.path.join(themes_dir, name + '_V')
     if os.path.isdir(vroot):
         if os.path.islink(vroot): r['errors'].append('%s_V is a symbolic link' % name)
@@ -166,6 +168,8 @@ def check_theme(themes_dir, name, require_meta=False):
             r['has_v'] = True
             f2, e2, w2 = scan_folder(vroot, name + '_V')
             files += f2; r['errors'] += e2; r['warnings'] += w2
+            if EXCLUDE_MUSIC and os.path.isdir(os.path.join(vroot, 'music')) and not os.path.islink(os.path.join(vroot, 'music')):
+                r['dirs'].append(name + '_V/music/')
     r['files'] = files
     r['unpacked'] = sum(s for _, _, s in files)
     if len(files) > MAX_FILES: r['errors'].append('%d files is over the %d files limit' % (len(files), MAX_FILES))
@@ -195,6 +199,10 @@ def build_zip(res, out_dir):
     ver = re.sub(r'[^0-9.]', '', res['meta'].get('version', ''))
     path = os.path.join(out_dir, zid + ('-' + ver if ver else '') + '.zip')   # the version is in the file name: a new version is a new address
     with zipfile.ZipFile(path, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+        for dname in sorted(res.get('dirs', [])):          # empty folders (music/), stored as directory entries
+            zi = zipfile.ZipInfo(dname, date_time=(2020, 1, 1, 0, 0, 0))
+            zi.external_attr = ((0o755 & 0xFFFF) << 16) | 0x10
+            z.writestr(zi, b'')
         for zname, ap, _ in sorted(res['files']):          # sorted + fixed date = same input gives the same zip
             zi = zipfile.ZipInfo(zname, date_time=(2020, 1, 1, 0, 0, 0))
             zi.compress_type = zipfile.ZIP_DEFLATED

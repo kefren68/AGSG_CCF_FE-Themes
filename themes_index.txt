@@ -1,4 +1,5 @@
 # id|name|version|author|license|min_launcher|zip_bytes|unpacked_bytes|sha256|has_vertical|file
+AGSG-mini|AGSG-mini|1.0|OrangeKryptonite|CC BY-NC-SA 4.0|1.7|94295411|94866326|58ad592f2931d1deb2e7b79d4a434a62542a92a855e7cacc052696e023245148|0|https://github.com/kefren68/AGSG_CCF_FE-Themes/releases/download/themes/AGSG-mini-1.0.zip
 AtariAge|AtariAge|1.0|kefren68|CC BY-NC-SA 4.0|1.7|25534406|26262499|22e9a55151c7bc71d51515ce572f5ebf39fbf9b886345ae88fea772a378df520|1|https://github.com/kefren68/AGSG_CCF_FE-Themes/releases/download/themes/AtariAge-1.0.zip
 Ckau|Ckau|1.0|kefren68|CC BY-NC-SA 4.0|1.7|20765681|23185130|365023b1ff3e33eea3bcbe87922f53dafbeca2911fad5f055f15abf3c9fc7a51|1|https://github.com/kefren68/AGSG_CCF_FE-Themes/releases/download/themes/Ckau-1.0.zip
 Ckau_bw|Ckau_bw|1.0|kefren68|CC BY-NC-SA 4.0|1.7|20161075|22187586|44290de7a05a0eda3f002d73ca6ba7a70aa3d971f02264002b66355455ae0bb3|1|https://github.com/kefren68/AGSG_CCF_FE-Themes/releases/download/themes/Ckau_bw-1.0.zip

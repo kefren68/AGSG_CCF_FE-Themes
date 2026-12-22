@@ -9,3 +9,4 @@ FunMachines|FunMachines|1.0|kefren68|CC BY-NC-SA 4.0|1.7|45163658|46888087|2d014
 GSG|GSG|1.0|kefren68|CC BY-NC-SA 4.0|1.7|45124252|48431741|9350423fcfeb2b0d0e7c71039db3475e51db2553b8248f9751af9b2df2c7330e|1|https://github.com/kefren68/AGSG_CCF_FE-Themes/releases/download/themes/GSG-1.0.zip
 GSG_3D|GSG_3D|1.0|kefren68|CC BY-NC-SA 4.0|1.7|45507765|48787894|34d320d56dfa1570cacd8b4d0098d8cc36fdf71a7a4f2e45e2e9c9dffcdce537|1|https://github.com/kefren68/AGSG_CCF_FE-Themes/releases/download/themes/GSG_3D-1.0.zip
 GSG_55th|GSG_55th|1.0|kefren68|CC BY-NC-SA 4.0|1.7|44112811|46246191|982bf47c4ce737503375faef37a9591151f1570fc076387a3b77bc5099214fe9|1|https://github.com/kefren68/AGSG_CCF_FE-Themes/releases/download/themes/GSG_55th-1.0.zip
+GSG_Carbon|GSG_Carbon|1.0|kefren68|CC BY-NC-SA 4.0|1.7|7727979|8232757|fefc21b2089bec3a84540118b788faa7fd39cc70f6ad397414d56c6c0e96f91b|0|https://github.com/kefren68/AGSG_CCF_FE-Themes/releases/download/themes/GSG_Carbon-1.0.zip
